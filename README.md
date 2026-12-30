@@ -1,78 +1,45 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=3B82F6&width=435&lines=Hello%2C%20I'm%20ZYQ" alt="Typing SVG" />
-</h1>
+<img src="./assets/night-express.webp" width="100%" alt="ZYQ · Night Express — 穿过云海与星轨的夜行列车">
+
+<img align="right" width="106" src="./assets/ticket-cat.webp" alt="拿着车票的机械猫">
+
+### 你好，我是 ZYQ ✦
+
+主线用 **Java 和 Vue** 写应用，支线用 **Python** 折腾 AI 和工程仿真。
+
+提瓦特旅行者，星穹列车开拓者。今天的隐藏成就是修好一个 Bug，没刷出两个新的。
+
+[发邮件给我](mailto:yuqi8413@gmail.com)　·　[全部仓库 ↗](https://github.com/zzyuqi?tab=repositories)
+
+### 沿途项目　⁄　Select a stop
+
+<p><a href="https://github.com/zzyuqi/comsolmcp">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/comsol-m.svg">
+    <img width="100%" src="./assets/comsol.svg" alt="COMSOL MCP · 用 MCP 在 COMSOL 6.4 里建模、配置物理场。">
+  </picture>
+</a></p>
+
+<p><a href="https://github.com/zzyuqi/api-proxy">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/relay-m.svg">
+    <img width="100%" src="./assets/relay.svg" alt="API Relay · 接入多家大模型，统一管理密钥、限流与日志。">
+  </picture>
+</a></p>
+
+<p><a href="https://github.com/zzyuqi/Drone-management-system-AI">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/drone-m.svg">
+    <img width="100%" src="./assets/drone.svg" alt="无人机问答助手 · 用自然语言查数据库，也能检索本地知识库。">
+  </picture>
+</a></p>
+
+<p><a href="https://github.com/zzyuqi/esp32s3_platformIO_wificontral">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/esp-m.svg">
+    <img width="100%" src="./assets/esp.svg" alt="ESP32-S3 · 在局域网里点一下网页，开发板上的灯就亮了。">
+  </picture>
+</a></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zzyuqi/zzyuqi/master/profile.png" alt="Profile" width="100%" />
-</p>
-
----
-
-<h2 align="center">💻 技术栈 💻</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Vue%20js-3.4-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
-
-<h2 align="center">📊 GitHub 统计 📊</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zzyuqi&show_icons=true&theme=default&locale=cn" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zzyuqi&layout=compact&theme=default&locale=cn" alt="Top Langs" />
-</p>
-
----
-
-<h2 align="center">📈 贡献图 📈</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zzyuqi&theme=vue&locale=cn" alt="Contribution Graph" />
-</p>
-
----
-
-<h2 align="center">📝 寄语 📝</h2>
-
-<h3 align="center">
-  <span style="color: #1E3A5F;">长风破浪会有时，直挂云帆济沧海</span>
-</h3>
-
-<h3 align="center">
-  <span style="color: #58A6FF;">路漫漫其修远兮，吾将上下而求索</span>
-</h3>
-
-
----
-
-<h2 align="center">🚀 项目展示 🚀</h2>
-
-<p align="center">
-  <a href="https://github.com/zzyuqi/api-proxy">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=zzyuqi&repo=api-proxy&theme=default&show_owner=true" alt="API Proxy" />
-  </a>
-</p>
-
----
-
-<h2 align="center">📫 联系我 📫</h2>
-
-<p align="center">
-  <span style="color: #58A6FF; font-size: 18px;">yuqi8413@gmail.com</span>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=time&height=100&section=footer" alt="Footer" />
+  <sub>✦　长风破浪会有时，直挂云帆济沧海。　✦</sub>
 </p>
