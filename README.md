@@ -1,4 +1,8 @@
-<img src="./assets/night-express.webp" width="100%" alt="ZYQ · Night Express — 穿过云海与星轨的夜行列车">
+<p><img src="./assets/night-express.webp" width="100%" alt="ZYQ · Night Express — 穿过云海与星轨的夜行列车"><br>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/contributions-m.svg">
+  <img width="100%" src="./assets/contributions.svg" alt="ZYQ 的 GitHub 年度贡献热力图">
+</picture></p>
 
 <img align="right" width="106" src="./assets/ticket-cat.webp" alt="拿着车票的机械猫">
 
