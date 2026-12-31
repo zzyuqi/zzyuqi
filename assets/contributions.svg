@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="195" viewBox="0 0 960 195" role="img" aria-label="1,035 contributions in 2026">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="195" viewBox="0 0 960 195" role="img" aria-label="1,047 contributions in 2026">
 <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#142d4b"/><stop offset="1" stop-color="#111b38"/></linearGradient></defs>
 <rect width="100%" height="100%" rx="15" fill="url(#bg)"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="#adc6e1" font-size="14">
-<text x="22" y="32" font-size="21" fill="#f3f7ff" font-weight="600">1,035 contributions in 2026</text>
+<text x="22" y="32" font-size="21" fill="#f3f7ff" font-weight="600">1,047 contributions in 2026</text>
 <text x="22" y="95" >Mon</text>
 <text x="22" y="127" >Wed</text>
 <text x="22" y="159" >Fri</text>
@@ -388,6 +388,6 @@
 <rect x="900" y="68" width="13" height="13" rx="2" fill="#275d78"/>
 <rect x="900" y="84" width="13" height="13" rx="2" fill="#275d78"/>
 <rect x="900" y="100" width="13" height="13" rx="2" fill="#275d78"/>
-<rect x="900" y="116" width="13" height="13" rx="2" fill="#275d78"/>
-<rect x="900" y="132" width="13" height="13" rx="2" fill="#263a59"/>
+<rect x="900" y="116" width="13" height="13" rx="2" fill="#268eaa"/>
+<rect x="900" y="132" width="13" height="13" rx="2" fill="#275d78"/>
 </g></svg>
